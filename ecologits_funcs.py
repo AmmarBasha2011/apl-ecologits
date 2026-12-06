@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة ecologits لـ APL.
 
-مكتبة ecologits للغة APL.
+مكتبة ecologits — مكتبة ecologits للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية ecologits، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -32,44 +32,30 @@ ECOLOGITS_FUNCS = {
     "يكولوجيتس_تراسيرس_هوجينجفاك_تراسير_هوجينجفاك_ينسترومينتور_ينسترومينت": "ecologits.tracers.huggingface_tracer.HuggingfaceInstrumentor.instrument",
     "يكولوجيتس_تراسيرس_وبيني_تراسير_افتح_AI_ينسترومينتور": "ecologits.tracers.openai_tracer.OpenAIInstrumentor",
     "يكولوجيتس_تراسيرس_وبيني_تراسير_افتح_AI_ينسترومينتور_ينسترومينت": "ecologits.tracers.openai_tracer.OpenAIInstrumentor.instrument",
-    "يكولوجيتس_تراسيرس_وبيني_تراسير_بارسيد_تشات_كومبليتيون": "ecologits.tracers.openai_tracer.ParsedChatCompletion",
-    "يكولوجيتس_تراسيرس_وبيني_تراسير_بارسيد_ريسبونس": "ecologits.tracers.openai_tracer.ParsedResponse",
     "يكولوجيتس_تراسيرس_وبيني_تراسير_تشات_كومبليتيون": "ecologits.tracers.openai_tracer.ChatCompletion",
     "يكولوجيتس_تراسيرس_وبيني_تراسير_تشات_كومبليتيون_مقطع": "ecologits.tracers.openai_tracer.ChatCompletionChunk",
     "يكولوجيتس_تراسيرس_وبيني_تراسير_ريسبونس": "ecologits.tracers.openai_tracer.Response",
-    "يكولوجيتس_تراسيرس_وبيني_تراسير_وبيني_اسينك_تشات_بارس_غلاف": "ecologits.tracers.openai_tracer.openai_async_chat_parse_wrapper",
     "يكولوجيتس_تراسيرس_وبيني_تراسير_وبيني_اسينك_تشات_غلاف": "ecologits.tracers.openai_tracer.openai_async_chat_wrapper",
     "يكولوجيتس_تراسيرس_وبيني_تراسير_وبيني_اسينك_تشات_غلاف_أساس": "ecologits.tracers.openai_tracer.openai_async_chat_wrapper_base",
     "يكولوجيتس_تراسيرس_وبيني_تراسير_وبيني_اسينك_تشات_غلاف_تدفق": "ecologits.tracers.openai_tracer.openai_async_chat_wrapper_stream",
-    "يكولوجيتس_تراسيرس_وبيني_تراسير_وبيني_اسينك_ريسبونسيس_بارس_غلاف": "ecologits.tracers.openai_tracer.openai_async_responses_parse_wrapper",
     "يكولوجيتس_تراسيرس_وبيني_تراسير_وبيني_اسينك_ريسبونسيس_غلاف": "ecologits.tracers.openai_tracer.openai_async_responses_wrapper",
     "يكولوجيتس_تراسيرس_وبيني_تراسير_وبيني_اسينك_ريسبونسيس_غلاف_أساس": "ecologits.tracers.openai_tracer.openai_async_responses_wrapper_base",
     "يكولوجيتس_تراسيرس_وبيني_تراسير_وبيني_اسينك_ريسبونسيس_غلاف_تدفق": "ecologits.tracers.openai_tracer.openai_async_responses_wrapper_stream",
-    "يكولوجيتس_تراسيرس_وبيني_تراسير_وبيني_تشات_بارس_غلاف": "ecologits.tracers.openai_tracer.openai_chat_parse_wrapper",
     "يكولوجيتس_تراسيرس_وبيني_تراسير_وبيني_تشات_غلاف": "ecologits.tracers.openai_tracer.openai_chat_wrapper",
     "يكولوجيتس_تراسيرس_وبيني_تراسير_وبيني_تشات_غلاف_تدفق": "ecologits.tracers.openai_tracer.openai_chat_wrapper_stream",
     "يكولوجيتس_تراسيرس_وبيني_تراسير_وبيني_تشات_غلاف_نون_تدفق": "ecologits.tracers.openai_tracer.openai_chat_wrapper_non_stream",
-    "يكولوجيتس_تراسيرس_وبيني_تراسير_وبيني_ريسبونسيس_بارس_غلاف": "ecologits.tracers.openai_tracer.openai_responses_parse_wrapper",
     "يكولوجيتس_تراسيرس_وبيني_تراسير_وبيني_ريسبونسيس_غلاف": "ecologits.tracers.openai_tracer.openai_responses_wrapper",
     "يكولوجيتس_تراسيرس_وبيني_تراسير_وبيني_ريسبونسيس_غلاف_تدفق": "ecologits.tracers.openai_tracer.openai_responses_wrapper_stream",
     "يكولوجيتس_تراسيرس_وبيني_تراسير_وبيني_ريسبونسيس_غلاف_نون_تدفق": "ecologits.tracers.openai_tracer.openai_responses_wrapper_non_stream",
-    "يكولوجيتس_تراسيرس_وتيلس_اسينك_يمباكتس_تدفق": "ecologits.tracers.utils.AsyncImpactsStream",
     "يكولوجيتس_تراسيرس_وتيلس_لم_يمباكتس": "ecologits.tracers.utils.llm_impacts",
-    "يكولوجيتس_تراسيرس_وتيلس_هل_راو_ريسبونس_ريكويست": "ecologits.tracers.utils.is_raw_response_request",
     "يكولوجيتس_تراسيرس_وتيلس_يمباكتس_اوتبوت": "ecologits.tracers.utils.ImpactsOutput",
     "يكولوجيتس_تراسيرس_وتيلس_يمباكتس_اوتبوت_أضف_وارنينج": "ecologits.tracers.utils.ImpactsOutput.add_warning",
     "يكولوجيتس_تراسيرس_وتيلس_يمباكتس_اوتبوت_أضف_يرورس": "ecologits.tracers.utils.ImpactsOutput.add_errors",
-    "يكولوجيتس_تراسيرس_وتيلس_يمباكتس_تدفق": "ecologits.tracers.utils.ImpactsStream",
-    "يكولوجيتس_تراكينج_جلب_اكتيف_تراكيرس": "ecologits.tracking.get_active_trackers",
-    "يكولوجيتس_تراكينج_ريكورد_يمباكتس": "ecologits.tracking.record_impacts",
-    "يكولوجيتس_تراكينج_هل_تراكينج_ينابليد": "ecologits.tracking.is_tracking_enabled",
-    "يكولوجيتس_تراكينج_يمباكتس_تراكير": "ecologits.tracking.ImpactsTracker",
     "يكولوجيتس_ستاتوس_ميساجيس_خطأ_ميساج": "ecologits.status_messages.ErrorMessage",
     "يكولوجيتس_ستاتوس_ميساجيس_خطأ_ميساج_فروم_كود": "ecologits.status_messages.ErrorMessage.from_code",
     "يكولوجيتس_ستاتوس_ميساجيس_زون_نوت_ريجيستيريد_خطأ": "ecologits.status_messages.ZoneNotRegisteredError",
     "يكولوجيتس_ستاتوس_ميساجيس_موديل_ارتش_مولتيمودال_وارنينج": "ecologits.status_messages.ModelArchMultimodalWarning",
     "يكولوجيتس_ستاتوس_ميساجيس_موديل_ارتش_نوت_ريليسيد_وارنينج": "ecologits.status_messages.ModelArchNotReleasedWarning",
-    "يكولوجيتس_ستاتوس_ميساجيس_موديل_اسم_فوزي_طابق_وارنينج": "ecologits.status_messages.ModelNameFuzzyMatchWarning",
     "يكولوجيتس_ستاتوس_ميساجيس_موديل_نوت_ريجيستيريد_خطأ": "ecologits.status_messages.ModelNotRegisteredError",
     "يكولوجيتس_ستاتوس_ميساجيس_وارنينج_ميساج": "ecologits.status_messages.WarningMessage",
     "يكولوجيتس_ستاتوس_ميساجيس_وارنينج_ميساج_فروم_كود": "ecologits.status_messages.WarningMessage.from_code",
@@ -97,11 +83,14 @@ ECOLOGITS_FUNCS = {
     "يكولوجيتس_موديل_ريبوسيتوري_موديل_فروم_جسون": "ecologits.model_repository.Model.from_json",
     "يكولوجيتس_وتيلس_مدى_قيمة_مدى_قيمة": "ecologits.utils.range_value.RangeValue",
     "يكولوجيتس_وتيلس_مدى_قيمة_مدى_قيمة_تشيك_وردير": "ecologits.utils.range_value.RangeValue.check_order",
+    "يكولوجيتس_وتيلس_وبينتيليميتري_افتح_تيليميتري": "ecologits.utils.opentelemetry.OpenTelemetry",
+    "يكولوجيتس_وتيلس_وبينتيليميتري_افتح_تيليميتري_ريكورد_ريكويست": "ecologits.utils.opentelemetry.OpenTelemetry.record_request",
+    "يكولوجيتس_وتيلس_وبينتيليميتري_افتح_تيليميتري_لابيلس": "ecologits.utils.opentelemetry.OpenTelemetryLabels",
+    "يكولوجيتس_وتيلس_وبينتيليميتري_جلب_كورينت_لابيلس": "ecologits.utils.opentelemetry.get_current_labels",
     "يكولوجيتس_يستيماتيونس_فيديو_بارس_ريسولوتيون": "ecologits.estimations.video.parse_resolution",
     "يكولوجيتس_يستيماتيونس_فيديو_بارس_قيمة_ور_مدى": "ecologits.estimations.video.parse_value_or_range",
     "يكولوجيتس_يستيماتيونس_فيديو_دوراتيون_إلى_فراميس": "ecologits.estimations.video.duration_to_frames",
     "يكولوجيتس_يستيماتيونس_فيديو_فيديو_يمباكتس": "ecologits.estimations.video.video_impacts",
-    "يكولوجيتس_يستيماتيونس_نص_نص_يمباكتس": "ecologits.estimations.text.text_impacts",
     "يكولوجيتس_يكسيبتيونس_تراسير_ينيتياليزاتيون_خطأ": "ecologits.exceptions.TracerInitializationError",
     "يكولوجيتس_يكسيبتيونس_موديلينج_خطأ": "ecologits.exceptions.ModelingError",
     "يكولوجيتس_يكسيبتيونس_يكو_لوجيتس_خطأ": "ecologits.exceptions.EcoLogitsError",
@@ -165,8 +154,6 @@ ECOLOGITS_CONSTS = {
     "يكولوجيتس_تراسيرس_انثروبيك_تراسير_بروفيدير": "ecologits.tracers.anthropic_tracer.PROVIDER",
     "يكولوجيتس_تراسيرس_هوجينجفاك_تراسير_بروفيدير": "ecologits.tracers.huggingface_tracer.PROVIDER",
     "يكولوجيتس_تراسيرس_وبيني_تراسير_بروفيدير": "ecologits.tracers.openai_tracer.PROVIDER",
-    "يكولوجيتس_تراسيرس_وتيلس_RAW_ريسبونس_هيدير": "ecologits.tracers.utils.RAW_RESPONSE_HEADER",
-    "يكولوجيتس_تراكينج_TYPE_تشيكينج": "ecologits.tracking.TYPE_CHECKING",
     "يكولوجيتس_ستاتوس_ميساجيس_ستاتوس_DOCS_URL": "ecologits.status_messages.STATUS_DOCS_URL",
     "يكولوجيتس_يمباكتس_فيديو_سيرفير_اكسيليراتورس": "ecologits.impacts.video.SERVER_ACCELERATORS",
     "يكولوجيتس_يمباكتس_فيديو_هاردوار_ليفيسبان": "ecologits.impacts.video.HARDWARE_LIFESPAN",
@@ -190,12 +177,12 @@ ECOLOGITS_CONSTS = {
     "يكولوجيتس_يمباكتس_لم_هاردوار_ليفيسبان": "ecologits.impacts.llm.HARDWARE_LIFESPAN",
 }
 
-IMPORT_MODULES = ['ecologits', 'ecologits.electricity_mix_repository', 'ecologits.estimations.text', 'ecologits.estimations.video', 'ecologits.exceptions', 'ecologits.impacts.dag', 'ecologits.impacts.llm', 'ecologits.impacts.modeling', 'ecologits.impacts.video', 'ecologits.log', 'ecologits.model_repository', 'ecologits.status_messages', 'ecologits.tracers.anthropic_tracer', 'ecologits.tracers.huggingface_tracer', 'ecologits.tracers.openai_tracer', 'ecologits.tracers.utils', 'ecologits.tracking', 'ecologits.utils.range_value']
+IMPORT_MODULES = ['ecologits', 'ecologits.electricity_mix_repository', 'ecologits.estimations.video', 'ecologits.exceptions', 'ecologits.impacts.dag', 'ecologits.impacts.llm', 'ecologits.impacts.modeling', 'ecologits.impacts.video', 'ecologits.log', 'ecologits.model_repository', 'ecologits.status_messages', 'ecologits.tracers.anthropic_tracer', 'ecologits.tracers.huggingface_tracer', 'ecologits.tracers.openai_tracer', 'ecologits.tracers.utils', 'ecologits.utils.opentelemetry', 'ecologits.utils.range_value']
 IMPORT_CHECK = r"(?<![\w.])(?:ecologits)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 ECOLOGITS_HELP = [
-    "# ecologits - مكتبة ecologits للغة APL",
+    "# ecologits - مكتبة ecologits — مكتبة ecologits للغة APL للغة APL",
 ]
 
 _ECOLOGITS_TOKEN = re.compile(
