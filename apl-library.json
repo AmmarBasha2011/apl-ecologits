@@ -3,7 +3,7 @@
  "package": "ecologits",
  "version": "1.0.0",
  "title": "مكتبة ecologits للغة APL",
- "description": "مكتبة ecologits للغة APL. كلمات عربية للغة APL تلف حزمة ecologits.",
+ "description": "تقدير أثر استخدام نماذج اللغة على البيئة بأسماء عربية: تتبّع الاستدعاءات المتدفّقة.",
  "entry": "ecologits_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
